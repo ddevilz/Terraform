@@ -16,3 +16,5 @@ crash.*.log
 # Sensitive variable files (may contain secrets)
 *.tfvars
 *.tfvars.json
+
+terraform-on-azure-cloud-main
